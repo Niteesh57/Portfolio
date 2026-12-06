@@ -1,948 +1,719 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nagi Reddy B V | AI Engineer — Backend & Agentic Systems</title>
-    <meta name="description"
-        content="Portfolio of Nagi Reddy B V — AI Engineer specialising in agentic systems, multimodal RAG, backend engineering, and cloud-native infrastructure.">
-
-    <!-- Styles -->
-    <link rel="stylesheet" href="css/styles.css">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-    <!-- Devicons -->
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
-        rel="stylesheet">
-</head>
-
-<body>
-
-    <!-- Preloader -->
-    <div class="preloader" id="preloader">
-        <div class="preloader-inner">
-            <div class="preloader-logo">BV<span class="preloader-dot"></span></div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#112620" />
+    <meta
+      name="description"
+      content="Nagi Reddy B V, cloud, backend and AI engineer in Bengaluru. Explore Kubernetes infrastructure, agentic AI and edge inference projects."
+    />
+    <title>Nagi Reddy B V — Engineering portfolio</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header id="home">
+      <nav class="wrap">
+        <a class="brand" href="#home" aria-label="Nagi Reddy home"
+          ><b>nr<span>.</span></b> Nagi Reddy B V</a
+        >
+        <div class="navlinks">
+          <a href="#projects">Projects</a><a href="#experience">Experience</a
+          ><a href="#events">Events</a>
         </div>
-    </div>
-
-    <!-- ===== HEADER / NAVBAR ===== -->
-    <header class="header" id="header">
-        <div class="container">
-            <nav class="navbar">
-                <div class="logo">
-                    <a href="#home">
-                        <span class="logo-text">BV</span>
-                        <span class="logo-dot"></span>
-                    </a>
-                </div>
-
-                <div class="nav-toggle" id="nav-toggle">
-                    <div class="hamburger" id="hamburger">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </div>
-                </div>
-
-                <ul class="nav-menu" id="nav-menu">
-                    <li><a href="#home" class="nav-link active">Home</a></li>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#experience" class="nav-link">Experience</a></li>
-                    <li><a href="#projects" class="nav-link">Projects</a></li>
-                    <li><a href="#awards" class="nav-link">Awards</a></li>
-                    <li><a href="#skills" class="nav-link">Skills</a></li>
-                    <li><a href="#education" class="nav-link">Education</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
+        <a class="navcontact" href="#contact">Get in touch ↗</a>
+      </nav>
     </header>
-
-    <!-- ===== HERO SECTION ===== -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <!-- Left: Text -->
-                <div class="hero-text">
-                    <p class="greeting">
-                        <span class="greeting-line"></span>
-                        Hello, I'm
-                    </p>
-                    <h1 class="hero-name">Nagi Reddy B V</h1>
-                    <div class="hero-title-wrap">
-                        <span class="typewriter-text" id="typewriter-text">AI Engineer</span><span
-                            class="typewriter-cursor">|</span>
-                    </div>
-                    <p class="hero-description">
-                        I build AI-powered products and the backend and cloud infrastructure that make them work in real
-                        environments. My work spans multi-agent systems, multimodal RAG, autonomous desktop agents,
-                        Kubernetes operations, and scalable backend services.
-                    </p>
-                    <div class="hero-cta">
-                        <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Get In Touch</a>
-                        <a href="#projects" class="btn btn-secondary"><i class="fas fa-layer-group"></i> View
-                            Projects</a>
-                        <a href="static/Resume_Nagi_Reddy_BV.pdf" class="btn btn-outline" target="_blank" download="AI Engineer - B V NAGI REDDY.pdf"><i class="fas fa-download"></i> Resume</a>
-                        <div class="hero-social-links">
-                            <a href="https://www.linkedin.com/in/b-v-nagi-reddy-741612203/" target="_blank"
-                                class="social-btn" title="LinkedIn" aria-label="LinkedIn"><i
-                                    class="fab fa-linkedin-in"></i></a>
-                            <a href="https://github.com/Niteesh57" target="_blank" class="social-btn" title="GitHub"
-                                aria-label="GitHub"><i class="fab fa-github"></i></a>
-                            <a href="mailto:nagireddybv5@gmail.com" class="social-btn" title="Email"
-                                aria-label="Email"><i class="far fa-envelope"></i></a>
-                            <a href="https://www.youtube.com/channel/UC2TeREKWZaMajhcaQkg6eZA" target="_blank"
-                                class="social-btn" title="YouTube" aria-label="YouTube"><i
-                                    class="fab fa-youtube"></i></a>
-                        </div>
-                    </div>
-                    <div class="hero-tech-stack">
-                        <p class="tech-label">// Primary stack</p>
-                        <div class="tech-icons">
-                            <i class="devicon-python-plain colored" title="Python"></i>
-                            <i class="devicon-go-plain colored" title="Go"></i>
-                            <i class="devicon-java-plain colored" title="Java"></i>
-                            <i class="devicon-fastapi-original colored" title="FastAPI"></i>
-                            <i class="devicon-kubernetes-plain colored" title="Kubernetes"></i>
-                            <i class="devicon-amazonwebservices-plain-wordmark colored" title="AWS"></i>
-                            <i class="devicon-googlecloud-plain colored" title="Google Cloud"></i>
-                            <i class="devicon-docker-plain colored" title="Docker"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right: Profile Image -->
-                <div class="hero-image">
-                    <div class="profile-wrapper">
-                        <div class="profile-img-wrap">
-                            <img src="static/Image.png" alt="Nagi Reddy B V" class="profile-img">
-                        </div>
-                    </div>
-                </div>
+    <main id="main">
+      <section class="hero" id="about">
+        <div class="wrap hero-grid">
+          <div>
+            <div class="eyebrow"><i></i> Bengaluru, India</div>
+            <h1>Nagi<br />Reddy<span>.</span></h1>
+            <h2>Cloud, backend &amp; AI engineer</h2>
+            <p>
+              I build the services that move device data, the infrastructure
+              that keeps them running, and AI tools that help people use what
+              they know.
+            </p>
+            <div class="actions">
+              <a class="btn" href="#projects">Explore my work ↓</a
+              ><a class="quiet" href="static/Resume_Nagi_Reddy_BV.pdf" download
+                >Résumé ↓</a
+              >
             </div>
+          </div>
+          <figure class="portrait">
+            <div class="photo">
+              <img
+                src="static/portrait.webp"
+                width="864"
+                height="940"
+                fetchpriority="high"
+                alt="Portrait of Nagi Reddy B V"
+              />
+            </div>
+            <figcaption>
+              <span>B V NAGI REDDY</span><span>12.97° N / 77.59° E</span>
+            </figcaption>
+          </figure>
         </div>
-    </section>
-
-    <!-- ===== STATS BAR ===== -->
-    <div class="stats-bar">
-        <div class="container">
-            <div class="stats-grid">
-                <div class="stat-item reveal">
-                    <div class="stat-number">
-                        <span class="counter" data-target="3">0</span><span class="stat-suffix">+</span>
-                    </div>
-                    <div class="stat-label">Years Experience</div>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat-item reveal">
-                    <div class="stat-number">
-                        <span class="counter" data-target="8">0</span>
-                    </div>
-                    <div class="stat-label">AI Projects</div>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat-item reveal">
-                    <div class="stat-number">
-                        <span class="counter" data-target="3">0</span>
-                    </div>
-                    <div class="stat-label">Companies</div>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat-item reveal">
-                    <div class="stat-number">
-                        <span class="counter" data-target="4">0</span>
-                    </div>
-                    <div class="stat-label">Hackathon Awards</div>
-                </div>
-            </div>
+      </section>
+      <section class="work wrap" id="projects">
+        <div class="sectionhead">
+          <div>
+            <p class="eyebrow">Engineering portfolio</p>
+            <h2>Selected work<span>.</span></h2>
+          </div>
+          <a class="quiet" href="#archive">Repository index ↓</a>
         </div>
-    </div>
-
-    <!-- ===== ABOUT SECTION ===== -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title reveal">About Me</h2>
-                <p class="section-subtitle reveal">// engineering profile</p>
+        <div class="cards">
+          <article class="card">
+            <div class="art graph" aria-hidden="true">
+              <div class="net">
+                <i></i><i></i><i></i><i></i><i></i><b>K8s</b>
+              </div>
             </div>
-
-            <div class="about-grid">
-                <!-- Left: Bio -->
-                <div class="about-text reveal">
-                    <p>
-                        I'm an <span class="about-highlight">AI Engineer</span> with 3+ years of software engineering
-                        experience building production-grade AI applications, distributed backend systems, and
-                        cloud-native platforms.
-                    </p>
-                    <p>
-                        My work spans <span class="about-highlight">multi-agent orchestration</span>, multimodal
-                        retrieval-augmented generation, autonomous desktop agents, Kubernetes operations at scale, and
-                        AI evaluation pipelines. I'm currently building IoT video-streaming infrastructure for ~100K
-                        devices and a multimodal manufacturing AI assistant at Kamikaze Solution.
-                    </p>
-                    <p>
-                        I'm particularly interested in systems where AI is one part of a larger engineering picture —
-                        retrieval, state, APIs, security, observability, and deployment all matter as much as the model
-                        itself.
-                    </p>
-                    <div class="about-cta">
-                        <a href="static/Resume_Nagi_Reddy_BV.pdf" class="btn btn-primary" target="_blank" download="AI Engineer - B V NAGI REDDY.pdf">
-                            <i class="fas fa-download"></i> Download Resume
-                        </a>
-                        <a href="#contact" class="btn btn-outline">
-                            <i class="fas fa-comments"></i> Let's Talk
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Right: Philosophy cards -->
-                <div class="philosophy-cards reveal">
-                    <div class="philosophy-card">
-                        <div class="philosophy-icon">
-                            <i class="fas fa-layer-group"></i>
-                        </div>
-                        <div class="philosophy-body">
-                            <h4>Full-Stack AI Thinking</h4>
-                            <p>Treat AI as part of a complete system: retrieval, APIs, state, security, observability,
-                                and deployment matter.</p>
-                        </div>
-                    </div>
-                    <div class="philosophy-card">
-                        <div class="philosophy-icon">
-                            <i class="fas fa-chart-line"></i>
-                        </div>
-                        <div class="philosophy-body">
-                            <h4>Measurable Evaluation</h4>
-                            <p>Prefer quantified evaluation over subjective quality claims — LLM-as-a-Judge, relevance
-                                benchmarks, and traces.</p>
-                        </div>
-                    </div>
-                    <div class="philosophy-card">
-                        <div class="philosophy-icon">
-                            <i class="fas fa-microchip"></i>
-                        </div>
-                        <div class="philosophy-body">
-                            <h4>Edge & Efficiency</h4>
-                            <p>Explore local inference, on-device AI, and ARM model optimization where connectivity and
-                                resources are constrained.</p>
-                        </div>
-                    </div>
-                    <div class="philosophy-card">
-                        <div class="philosophy-icon">
-                            <i class="fas fa-user-shield"></i>
-                        </div>
-                        <div class="philosophy-body">
-                            <h4>Human-in-the-Loop</h4>
-                            <p>Use human approval for sensitive autonomous actions. Autonomous systems must remain
-                                auditable and controllable.</p>
-                        </div>
-                    </div>
-                </div>
+            <div class="cardbody">
+              <small>Cloud infrastructure</small>
+              <h3>Pilot Kubernetes</h3>
+              <p>What breaks when a Kubernetes resource fails?</p>
+              <div class="stack">Go · Kubernetes · FalkorDB</div>
+              <details>
+                <summary>Engineering notes</summary>
+                <p>
+                  I modeled cluster dependencies and RBAC relationships in
+                  FalkorDB and used Cypher to trace which services a failure
+                  could affect.
+                </p>
+              </details>
+              <a href="https://github.com/Niteesh57/Pilot-Kubernetes"
+                >GitHub repository ↗</a
+              >
             </div>
+          </article>
+          <article class="card">
+            <div class="art nova" aria-hidden="true">
+              <div class="orbit"><i></i><b>✳</b></div>
+            </div>
+            <div class="cardbody">
+              <small>Agentic AI</small>
+              <h3>Autonomous Nova</h3>
+              <p>Bring an operator into the agent’s decision loop.</p>
+              <div class="stack">Python · FastAPI · AWS Bedrock</div>
+              <details>
+                <summary>Engineering notes</summary>
+                <p>
+                  I built a FastAPI backend that combines Bedrock inference,
+                  retrieval and WebSockets. DevOps actions require human
+                  approval before execution.
+                  <a
+                    href="https://builder.aws.com/content/3Ar4KEPWDqzk5LJjEdOq09rTxAO/autonomous-nova-how-we-built-an-ai-operations-layer-for-startups-using-amazon-nova"
+                    >Read our AWS build story &#8599;</a
+                  >
+                </p>
+              </details>
+              <a href="https://github.com/Niteesh57/Nova_ERP_AEI_BACKEND"
+                >GitHub repository ↗</a
+              >
+            </div>
+          </article>
+          <article class="card">
+            <div class="art chip" aria-hidden="true">
+              <div class="processor"><b>ARM</b></div>
+            </div>
+            <div class="cardbody">
+              <small>Edge inference</small>
+              <h3>SiliconGraph</h3>
+              <p>Explore what it takes to run a model on ARM.</p>
+              <div class="stack">C++ · MLIR · LiteRT</div>
+              <details>
+                <summary>Engineering notes</summary>
+                <p>
+                  I worked on model optimization, quantization and memory
+                  planning for ARM hardware, using LiteRT for local inference
+                  and LiteLLM for model API routing.
+                </p>
+              </details>
+              <a href="https://github.com/Niteesh57/SiliconGraph"
+                >GitHub repository ↗</a
+              >
+            </div>
+          </article>
         </div>
-    </section>
-
-    <!-- ===== EXPERIENCE SECTION ===== -->
-    <section id="experience" class="experience">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title reveal">Experience</h2>
-                <p class="section-subtitle reveal">// professional journey</p>
-            </div>
-
-            <div class="timeline">
-
-                <!-- Kamikaze Solution -->
-                <div class="timeline-item reveal">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
-                        <div class="timeline-header">
-                            <div>
-                                <span class="timeline-period">Nov 2025 — Present</span>
-                                <h3 class="timeline-role">Junior Cloud Development Engineer</h3>
-                                <h4 class="timeline-company"><span class="company-dot company-dot-green"></span>Kamikaze
-                                    Solution Pvt. Ltd. · Bengaluru</h4>
-                            </div>
-                            <span class="timeline-badge badge badge-emerald">Current</span>
-                        </div>
-                        <ul class="timeline-desc">
-                            <li>Designed and developed a high-availability video-streaming platform using Go, AWS, and
-                                Kubernetes supporting continuous streaming from ~100,000 IoT dashcam devices.</li>
-                            <li>Developed and managed 7 Go microservices with Kubernetes deployment, resource
-                                optimisation, health checks, circuit-breaker patterns, and KEDA autoscaling.</li>
-                            <li>Used AWS S3, VPC, EFS, Route 53, and CloudWatch for infrastructure; implemented secure
-                                service-to-service communication and Kubernetes Network Policies.</li>
-                            <li>Built a custom Keycloak Java provider for plugin-based IoT device authentication,
-                                replacing a managed authentication approach with a customisable in-house solution.</li>
-                            <li>Developed a multimodal manufacturing AI assistant with image and text embeddings,
-                                multi-agent retrieval workflows, MongoDB/PostgreSQL, and LangSmith evaluation —
-                                achieving ~90% answer relevance under LLM-as-a-Judge evaluation.</li>
-                        </ul>
-                        <div class="timeline-tags">
-                            <div class="timeline-tag"><i class="devicon-go-plain colored"></i><span>Go</span></div>
-                            <div class="timeline-tag"><i
-                                    class="devicon-kubernetes-plain colored"></i><span>Kubernetes</span></div>
-                            <div class="timeline-tag"><i
-                                    class="devicon-amazonwebservices-plain-wordmark colored"></i><span>AWS</span></div>
-                            <div class="timeline-tag"><i class="devicon-python-plain colored"></i><span>Python</span>
-                            </div>
-                            <div class="timeline-tag"><i class="fas fa-robot"></i><span>Multi-Agent RAG</span></div>
-                            <div class="timeline-tag"><i class="devicon-java-plain colored"></i><span>Keycloak /
-                                    Java</span></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Buildnetic -->
-                <div class="timeline-item reveal">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
-                        <div class="timeline-header">
-                            <div>
-                                <span class="timeline-period">May 2025 — Nov 2025</span>
-                                <h3 class="timeline-role">Software Developer</h3>
-                                <h4 class="timeline-company"><span
-                                        class="company-dot company-dot-indigo"></span>Buildnetic · India</h4>
-                            </div>
-                        </div>
-                        <ul class="timeline-desc">
-                            <li>Developed Python/FastAPI backend services and automated data pipelines to collect and
-                                process product and travel industry information at scale.</li>
-                            <li>Built image- and text-embedding-based product matching workflows, improving reported
-                                matching accuracy from ~60% to ~75% (+15 percentage points).</li>
-                            <li>Developed LLM chatbots and multi-agent information retrieval systems, connecting backend
-                                APIs and data pipelines to AI-powered application flows.</li>
-                            <li>Built a hotel price intelligence system that collected and analysed competitor pricing,
-                                events data, and market conditions.</li>
-                        </ul>
-                        <div class="timeline-tags">
-                            <div class="timeline-tag"><i class="devicon-python-plain colored"></i><span>Python</span>
-                            </div>
-                            <div class="timeline-tag"><i
-                                    class="devicon-fastapi-original colored"></i><span>FastAPI</span></div>
-                            <div class="timeline-tag"><i class="fas fa-vector-square"></i><span>Embeddings</span></div>
-                            <div class="timeline-tag"><i class="fas fa-robot"></i><span>LangChain / LangGraph</span>
-                            </div>
-                            <div class="timeline-tag"><i class="devicon-mongodb-plain colored"></i><span>MongoDB</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Nellsys Technologies -->
-                <div class="timeline-item reveal">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
-                        <div class="timeline-header">
-                            <div>
-                                <span class="timeline-period">Mar 2024 — May 2025</span>
-                                <h3 class="timeline-role">Software Engineer I</h3>
-                                <h4 class="timeline-company"><span class="company-dot company-dot-cyan"></span>Nellsys
-                                    Technologies Pvt. Ltd. · Hyderabad</h4>
-                            </div>
-                        </div>
-                        <ul class="timeline-desc">
-                            <li>Developed backend REST APIs and reusable modules using Java, JPA, PHP, and MVC
-                                architecture for business applications including a tourism and devotional booking
-                                platform.</li>
-                            <li>Integrated Twilio WhatsApp and Razorpay APIs to develop an admin portal that automated
-                                the sales team's manual communication and payment workflows.</li>
-                            <li>Participated in 8+ Agile sprints, code reviews, CI/CD pipeline management, and
-                                debugging/production release operations.</li>
-                        </ul>
-                        <div class="timeline-tags">
-                            <div class="timeline-tag"><i class="devicon-java-plain colored"></i><span>Java</span></div>
-                            <div class="timeline-tag"><i class="devicon-php-plain colored"></i><span>PHP</span></div>
-                            <div class="timeline-tag"><i class="devicon-react-original colored"></i><span>React</span>
-                            </div>
-                            <div class="timeline-tag"><i class="fas fa-credit-card"></i><span>Razorpay</span></div>
-                            <div class="timeline-tag"><i class="fab fa-whatsapp"></i><span>Twilio</span></div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
+        <details id="archive" class="archive">
+          <summary>Explore all 53 public repositories</summary>
+          <div class="archive-tools" hidden>
+            <label for="search">Find a repository</label
+            ><input
+              id="search"
+              type="search"
+              placeholder="Search by name or language"
+            /><output id="count" aria-live="polite"></output>
+          </div>
+          <ul class="repolist">
+            <li>
+              <a href="https://github.com/Niteesh57/AeroProject"
+                >AeroProject ↗</a
+              ><small>TypeScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/AgentID">AgentID ↗</a
+              ><small></small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/AgentX-AI">AgentX-AI ↗</a
+              ><small>TypeScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Any_Voice">Any_Voice ↗</a
+              ><small>Python</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/ArogyaNet">ArogyaNet ↗</a
+              ><small>TypeScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/ArogyaNet_AI"
+                >ArogyaNet_AI ↗</a
+              ><small>Python</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/ArogyaNet_AI_Mobile_App"
+                >ArogyaNet_AI_Mobile_App ↗</a
+              ><small>TypeScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/ArogyaNet_Intelligence"
+                >ArogyaNet_Intelligence ↗</a
+              ><small>TypeScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Astra">Astra ↗</a
+              ><small></small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Book">Book ↗</a
+              ><small></small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/codingchallenges"
+                >codingchallenges ↗</a
+              ><small>Jupyter Notebook</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/crowdshield-ai"
+                >crowdshield-ai ↗</a
+              ><small>Python</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Cup_Work">Cup_Work ↗</a
+              ><small>TypeScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Demo_git">Demo_git ↗</a
+              ><small>Jupyter Notebook</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Diwali">Diwali ↗</a
+              ><small>TypeScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/EcoTrace">EcoTrace ↗</a
+              ><small>JavaScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/GeminiHackathon"
+                >GeminiHackathon ↗</a
+              ><small></small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Gemma-dev">Gemma-dev ↗</a
+              ><small></small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Gen_Mind">Gen_Mind ↗</a
+              ><small>Python</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/GEN_Z_learn_OpenAI"
+                >GEN_Z_learn_OpenAI ↗</a
+              ><small>TypeScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/GoFarmer">GoFarmer ↗</a
+              ><small>TypeScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/GoFarmer-backend"
+                >GoFarmer-backend ↗</a
+              ><small>Python</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/GoogleGraphLearning"
+                >GoogleGraphLearning ↗</a
+              ><small>JavaScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/GuardAgent">GuardAgent ↗</a
+              ><small>Python</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Javascript">Javascript ↗</a
+              ><small>HTML</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Kindy">Kindy ↗</a
+              ><small>JavaScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/knowledgeforge"
+                >knowledgeforge ↗</a
+              ><small>TypeScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/LiveKitSarvam-VoiceAgent"
+                >LiveKitSarvam-VoiceAgent ↗</a
+              ><small>Python</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/LogesticDimention"
+                >LogesticDimention ↗</a
+              ><small></small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Media_Gen">Media_Gen ↗</a
+              ><small>TypeScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/MusicClassification"
+                >MusicClassification ↗</a
+              ><small>Jupyter Notebook</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/name-style">name-style ↗</a
+              ><small>CSS</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/NASA-NODE.JS"
+                >NASA-NODE.JS ↗</a
+              ><small>JavaScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Node">Node ↗</a
+              ><small>JavaScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Nova_ERP_AEI_BACKEND"
+                >Nova_ERP_AEI_BACKEND ↗</a
+              ><small>Python</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Nova_ERP_AEI_REACT"
+                >Nova_ERP_AEI_REACT ↗</a
+              ><small>TypeScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/OmniRetail">OmniRetail ↗</a
+              ><small>C#</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Opik_Team_EcoPulse"
+                >Opik_Team_EcoPulse ↗</a
+              ><small>JavaScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Opik_Team_EcoPulse_Backend"
+                >Opik_Team_EcoPulse_Backend ↗</a
+              ><small>Python</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Pilot-Kubernetes"
+                >Pilot-Kubernetes ↗</a
+              ><small>Go · Fork</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Portfolio">Portfolio ↗</a
+              ><small>HTML</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Problem-Solving-Python"
+                >Problem-Solving-Python ↗</a
+              ><small>Python</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Project-Node"
+                >Project-Node ↗</a
+              ><small>JavaScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/PythonServer"
+                >PythonServer ↗</a
+              ><small>Python</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/QwenMemoryOS"
+                >QwenMemoryOS ↗</a
+              ><small>TypeScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/reviewapi">reviewapi ↗</a
+              ><small>Python</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Sentimental_analysis"
+                >Sentimental_analysis ↗</a
+              ><small>Jupyter Notebook</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/SiliconGraph"
+                >SiliconGraph ↗</a
+              ><small>C++</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/SocialContext"
+                >SocialContext ↗</a
+              ><small>Python</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Speech-Recognition-"
+                >Speech-Recognition- ↗</a
+              ><small>Jupyter Notebook</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/Task">Task ↗</a
+              ><small>TypeScript</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/TestCode">TestCode ↗</a
+              ><small>Python</small>
+            </li>
+            <li>
+              <a href="https://github.com/Niteesh57/tigerdb">tigerdb ↗</a
+              ><small>Python</small>
+            </li>
+          </ul>
+          <a href="https://github.com/Niteesh57?tab=repositories"
+            >See current repositories on GitHub ↗</a
+          >
+        </details>
+      </section>
+      <section id="events" class="event-section">
+        <div class="wrap split">
+          <div>
+            <p class="eyebrow">Hackathons</p>
+            <h2>Event notebook<span>.</span></h2>
+            <p class="event-intro">
+              Four builds, from a multilingual phone agent to a desktop
+              assistant. Open a story for the decisions behind the demo.
+            </p>
+            <a
+              class="event-link"
+              href="https://www.linkedin.com/in/b-v-nagi-reddy-741612203/recent-activity/all/"
+              >My LinkedIn activity &#8599;</a
+            >
+          </div>
+          <div>
+            <details class="event-story" id="event-any-voice" open>
+              <summary>
+                <span
+                  ><small>Build with Agora</small
+                  ><strong>Any Voice</strong></span
+                ><span class="event-result">Bengaluru, 2026</span>
+              </summary>
+              <div class="event-content">
+                <p>
+                  I wanted someone watching a tutorial in another language to be
+                  able to follow it, then ask what to do next. At Build with
+                  Agora I built a working voice prototype and recorded a
+                  two-and-a-half-minute walkthrough.
+                </p>
+                <p>
+                  A listener can hear a compatible video in their own language
+                  or switch to two-way translation for a face-to-face
+                  conversation. Bubble can recall instructions from a video,
+                  save a task or search YouTube by voice.
+                </p>
+                <p>
+                  Agora supplied real-time audio, translation and its
+                  Conversational AI Engine. I connected reasoning, memory and
+                  tools behind the assistant and used Murf Falcon for voice
+                  output.
+                </p>
+                <a href="https://github.com/Niteesh57/Any_Voice"
+                  >Explore Any Voice on GitHub &#8599;</a
+                >
+              </div>
+            </details>
+            <details class="event-story" id="event-cup-work">
+              <summary>
+                <span
+                  ><small>All Things Agentic Hackathon</small
+                  ><strong>Cup Work</strong></span
+                ><span class="event-result">Desktop automation</span>
+              </summary>
+              <div class="event-content">
+                <p>
+                  We explored how an agent could complete a task in an
+                  application that had no custom integration. The desktop itself
+                  became the interface.
+                </p>
+                <p>
+                  Give the agent a goal. It observes the screen, chooses a
+                  keyboard or mouse action, and checks the screen again to see
+                  whether the action worked.
+                </p>
+                <p>
+                  The verification step matters: sending a click tells the agent
+                  what it tried, while observing the next screen tells it
+                  whether to continue or ask for approval.
+                </p>
+                <a href="https://youtu.be/Qo0pyuk2Whs"
+                  >Watch the Cup Work demo &#8599;</a
+                >
+              </div>
+            </details>
+            <details class="event-story" id="event-autonomous-nova">
+              <summary>
+                <span
+                  ><small>Amazon Nova AI Hackathon</small
+                  ><strong>Autonomous Nova</strong></span
+                ><span class="event-result">Bonus Blog Post Prize</span>
+              </summary>
+              <div class="event-content">
+                <p>
+                  Our team explored which operational tasks a small startup
+                  could hand to an AI assistant. We built a voice support
+                  assistant with knowledge retrieval, alongside agents for
+                  vendor research and engineering work.
+                </p>
+                <p>
+                  I worked on the FastAPI backend that connects Bedrock
+                  inference, retrieval and WebSockets. A human approval step
+                  sits between an engineering agent proposing a DevOps action
+                  and executing it.
+                </p>
+                <p>
+                  Our team won the Bonus Blog Post Prize for documenting the
+                  build. The write-up walks through how the components fit
+                  together.
+                </p>
+                <a
+                  href="https://builder.aws.com/content/3Ar4KEPWDqzk5LJjEdOq09rTxAO/autonomous-nova-how-we-built-an-ai-operations-layer-for-startups-using-amazon-nova"
+                  >Read our AWS build story &#8599;</a
+                >
+              </div>
+            </details>
+            <details class="event-story" id="event-zeppy">
+              <summary>
+                <span
+                  ><small>Gemini 3 Bengaluru Hackathon</small
+                  ><strong>Zeppy</strong></span
+                ><span class="event-result">Second prize</span>
+              </summary>
+              <div class="event-content">
+                <p>
+                  Lokeswaran Aruljothy and I built Zeppy around a familiar
+                  chore: calling several businesses and asking each the same
+                  questions. With Zeppy, the caller describes the requirement
+                  once.
+                </p>
+                <p>
+                  Zeppy calls businesses in parallel, asks structured questions
+                  in their preferred language and summarizes the responses. We
+                  used LiveKit for WebRTC, Gemini for real-time conversation and
+                  Twilio for telephony.
+                </p>
+                <p>
+                  We placed second among 80+ teams and 450+ participants,
+                  earning $30,000 in Gemini AI credits as a team. I came away
+                  with hands-on experience connecting a live conversation to a
+                  structured workflow.
+                </p>
+                <a
+                  href="https://www.linkedin.com/in/b-v-nagi-reddy-741612203/recent-activity/all/"
+                  >Explore my LinkedIn activity &#8599;</a
+                >
+              </div>
+            </details>
+          </div>
         </div>
-    </section>
-
-    <!-- ===== PROJECTS SECTION ===== -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title reveal">Projects</h2>
-                <p class="section-subtitle reveal">// built & shipped</p>
-            </div>
-
-            <!-- Filter Buttons -->
-            <div class="project-filters reveal">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="agentic">AI / Agentic</button>
-                <button class="filter-btn" data-filter="cloud">Cloud / K8s</button>
-                <button class="filter-btn" data-filter="edge">Edge AI</button>
-                <button class="filter-btn" data-filter="security">Security</button>
-            </div>
-
-            <div class="projects-grid">
-
-                <!-- 1. Pilot Kubernetes -->
-                <div class="project-card reveal" data-category="cloud agentic">
-                    <div class="card-top">
-                        <span class="badge badge-indigo">Cloud / K8s</span>
-                    </div>
-                    <h3 class="project-title">Pilot Kubernetes</h3>
-                    <p class="project-desc">
-                        AI-native Kubernetes operations platform that models cluster resources, dependencies, and
-                        relationships as a connected graph. An AI SRE agent uses graph context to investigate incidents,
-                        trace dependencies, analyse blast radius, and recommend remediation.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Go</span>
-                        <span class="tech-tag">Kubernetes</span>
-                        <span class="tech-tag">FalkorDB</span>
-                        <span class="tech-tag">Graph Queries</span>
-                        <span class="tech-tag">Google Cloud</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Niteesh57/Pilot-Kubernetes" target="_blank"
-                            class="project-link-btn">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                    </div>
-                </div>
-
-                <!-- 2. Autonomous Nova -->
-                <div class="project-card reveal" data-category="agentic">
-                    <div class="card-top">
-                        <span class="badge badge-violet">AI / Agentic</span>
-                        <span class="hackathon-badge"><i class="fas fa-trophy"></i> Hackathon</span>
-                    </div>
-                    <h3 class="project-title">Autonomous Nova</h3>
-                    <p class="project-desc">
-                        Enterprise AI platform combining video-based security analysis, multimodal voice assistance
-                        (Amazon Nova 2 Sonic), autonomous browser-based market intelligence, and AI-driven DevOps
-                        workflows — with human approval for sensitive actions. Built for the Amazon Nova AI Hackathon.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">FastAPI</span>
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">AWS Bedrock</span>
-                        <span class="tech-tag">Amazon Nova</span>
-                        <span class="tech-tag">React</span>
-                        <span class="tech-tag">WebSockets</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Niteesh57/Nova_ERP_AEI_BACKEND" target="_blank"
-                            class="project-link-btn">
-                            <i class="fab fa-github"></i> Backend
-                        </a>
-                        <a href="https://builder.aws.com/content/3Ar4KEPWDqzk5LJjEdOq09rTxAO/autonomous-nova-how-we-built-an-ai-operations-layer-for-startups-using-amazon-nova"
-                            target="_blank" class="project-link-btn">
-                            <i class="fas fa-file-alt"></i> Article
-                        </a>
-                    </div>
-                </div>
-
-                <!-- 3. Cup Work -->
-                <div class="project-card reveal" data-category="agentic">
-                    <div class="card-top">
-                        <span class="badge badge-violet">AI / Agentic</span>
-                        <span class="hackathon-badge"><i class="fas fa-trophy"></i> Hackathon</span>
-                    </div>
-                    <h3 class="project-title">Cup Work</h3>
-                    <p class="project-desc">
-                        Autonomous desktop AI agent that uses screen perception, keyboard/mouse control, and multi-agent
-                        orchestration to execute and verify multi-step tasks across desktop applications — with
-                        human-in-the-loop approval for sensitive actions. Deployed on Google Cloud Run.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Gemini 3.7</span>
-                        <span class="tech-tag">Google ADK</span>
-                        <span class="tech-tag">Electron</span>
-                        <span class="tech-tag">FastAPI</span>
-                        <span class="tech-tag">Google Cloud Run</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Niteesh57/Cup_Work" target="_blank" class="project-link-btn">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                        <a href="https://cup-work-git-619077244859.us-central1.run.app" target="_blank"
-                            class="project-link-btn">
-                            <i class="fas fa-globe"></i> Live Demo
-                        </a>
-                        <a href="https://youtu.be/Qo0pyuk2Whs" target="_blank" class="project-link-btn">
-                            <i class="fab fa-youtube"></i> Video
-                        </a>
-                    </div>
-                </div>
-
-                <!-- 4. KnowledgeForge -->
-                <div class="project-card reveal" data-category="agentic">
-                    <div class="card-top">
-                        <span class="badge badge-violet">AI / Agentic</span>
-                        <span class="hackathon-badge"><i class="fas fa-trophy"></i> Hackathon</span>
-                    </div>
-                    <h3 class="project-title">KnowledgeForge</h3>
-                    <p class="project-desc">
-                        Multi-agent interactive learning platform that transforms educational prompts into interactive
-                        games, CLI sandboxes, algorithm visualisers, comics, and simulations. Uses LangGraph for
-                        stateful orchestration and Azure AI Search to retrieve structured visual assets. Microsoft
-                        Agents League submission.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">LangGraph</span>
-                        <span class="tech-tag">FastAPI</span>
-                        <span class="tech-tag">Azure AI Search</span>
-                        <span class="tech-tag">Groq</span>
-                        <span class="tech-tag">React</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Niteesh57/knowledgeforge" target="_blank" class="project-link-btn">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                        <a href="https://knowledgeforge-production-064c.up.railway.app" target="_blank"
-                            class="project-link-btn">
-                            <i class="fas fa-globe"></i> Live Demo
-                        </a>
-                        <a href="https://www.youtube.com/watch?v=8YPDC3mczpY" target="_blank" class="project-link-btn">
-                            <i class="fab fa-youtube"></i> Video
-                        </a>
-                    </div>
-                </div>
-
-                <!-- 5. CrowdShield AI -->
-                <div class="project-card reveal" data-category="security">
-                    <div class="card-top">
-                        <span class="badge badge-cyan">Security</span>
-                    </div>
-                    <h3 class="project-title">CrowdShield AI</h3>
-                    <p class="project-desc">
-                        AI-assisted endpoint security monitoring pipeline combining Sysmon telemetry, Splunk, Kafka,
-                        PID-correlation event buffering, deterministic detection rules, and LLM-based threat
-                        investigation. Critical rule matches bypass LLM analysis to reduce detection latency.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Splunk</span>
-                        <span class="tech-tag">Apache Kafka</span>
-                        <span class="tech-tag">Sysmon</span>
-                        <span class="tech-tag">Groq LLM</span>
-                        <span class="tech-tag">Docker</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Niteesh57/crowdshield-ai" target="_blank" class="project-link-btn">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                    </div>
-                </div>
-
-                <!-- 6. SiliconGraph -->
-                <div class="project-card reveal" data-category="edge">
-                    <div class="card-top">
-                        <span class="badge badge-amber">Edge AI</span>
-                    </div>
-                    <h3 class="project-title">SiliconGraph</h3>
-                    <p class="project-desc">
-                        Hardware-aware AI compiler that packages open-source models (Llama, Gemma, Qwen, Phi) into
-                        optimised execution graphs for ARM devices, with graph selection based on hardware profile,
-                        memory budget, quantisation precision (FP16/INT8/INT4), and runtime conditions.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">C++</span>
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">LLVM</span>
-                        <span class="tech-tag">MLIR</span>
-                        <span class="tech-tag">ARM</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Niteesh57/SiliconGraph" target="_blank" class="project-link-btn">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                    </div>
-                </div>
-
-                <!-- 7. GoFarmer -->
-                <div class="project-card reveal" data-category="edge">
-                    <div class="card-top">
-                        <span class="badge badge-amber">Edge AI</span>
-                    </div>
-                    <h3 class="project-title">GoFarmer</h3>
-                    <p class="project-desc">
-                        Offline-first agricultural AI assistant for Android that combines on-device Gemma 4 inference
-                        via the Cactus engine, voice interaction, image-based crop disease identification, RAG, and tool
-                        calling — with hardware-aware memory triage to support low-RAM devices.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">React Native</span>
-                        <span class="tech-tag">Gemma 4</span>
-                        <span class="tech-tag">Cactus Engine</span>
-                        <span class="tech-tag">RAG</span>
-                        <span class="tech-tag">Android</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Niteesh57/GoFarmer" target="_blank" class="project-link-btn">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                    </div>
-                </div>
-
-                <!-- 8. Zeppy -->
-                <div class="project-card reveal" data-category="agentic">
-                    <div class="card-top">
-                        <span class="badge badge-violet">AI / Agentic</span>
-                        <span class="hackathon-badge hackathon-badge-gold"><i class="fas fa-medal"></i> 2nd Prize</span>
-                    </div>
-                    <h3 class="project-title">Zeppy</h3>
-                    <p class="project-desc">
-                        Multilingual AI voice-calling agent using real-time Gemini capabilities, LiveKit WebRTC, and
-                        Twilio for voice infrastructure. Awarded 2nd Prize at the Gemini 3 Bengaluru Hackathon organised
-                        by Google DeepMind × Cerebral Valley.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Gemini Live</span>
-                        <span class="tech-tag">LiveKit WebRTC</span>
-                        <span class="tech-tag">Twilio</span>
-                        <span class="tech-tag">Python</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://lnkd.in/p/dbkyQMm7" target="_blank" class="project-link-btn">
-                            <i class="fas fa-trophy"></i> Recognition
-                        </a>
-                    </div>
-                </div>
-
-            </div>
+      </section>
+      <section class="career" id="experience">
+        <div class="wrap split">
+          <div>
+            <p class="eyebrow">Career</p>
+            <h2>Experience<span>.</span></h2>
+          </div>
+          <div>
+            <article class="job">
+              <small>Nov 2025 – present</small>
+              <h3>Kamikaze Solutions</h3>
+              <strong>Junior Cloud Development Engineer</strong>
+              <p>
+                I maintain seven microservices for an IoT streaming platform
+                designed for about 100,000 devices. For manufacturing teams, I
+                helped build a multimodal assistant that retrieves answers from
+                15–25 document indexes.
+              </p>
+              <div class="stack">
+                AWS EKS · Terraform · Kafka · Elasticsearch
+              </div>
+              <details class="role-notes">
+                <summary>Cloud infrastructure &amp; AI evaluation</summary>
+                <p>
+                  I support Toshiba as a client. I built reusable Terraform
+                  modules, configured three load balancers and private subnets,
+                  and automated deployments with Jenkins and GitHub Actions. On
+                  the manufacturing assistant, I used LangSmith to evaluate
+                  answers and measured about 90% answer relevance.
+                </p>
+              </details>
+            </article>
+            <article class="job">
+              <small>May – Nov 2025</small>
+              <h3>Buildnetic</h3>
+              <strong>Software Developer</strong>
+              <p>
+                Built Python APIs and ingestion pipelines for 10+ clients.
+                Combining embeddings, PostgreSQL and re-ranking raised
+                product-matching accuracy from about 60% to 75%.
+              </p>
+              <div class="stack">
+                FastAPI · PostgreSQL · pgvector · Google Cloud
+              </div>
+              <details class="role-notes">
+                <summary>How product matching worked</summary>
+                <p>
+                  Our Python services retrieved candidate products from
+                  PostgreSQL with pgvector. We re-ranked the candidates using
+                  text and image embeddings, exposed results through FastAPI and
+                  supported releases on Google Cloud.
+                </p>
+              </details>
+            </article>
+            <article class="job">
+              <small>Mar 2024 – May 2025</small>
+              <h3>Nellsys Technologies</h3>
+              <strong>Software Engineer I</strong>
+              <p>
+                Developed and maintained 40+ REST APIs, including insurance
+                onboarding and policy issuance. Integrated identity
+                verification, Razorpay payments and WhatsApp messaging.
+              </p>
+              <div class="stack">
+                Java · Spring · PHP/Laravel · Azure DevOps
+              </div>
+              <details class="role-notes">
+                <summary>Web development &amp; delivery</summary>
+                <p>
+                  I worked with Laravel, Next.js, Nginx and Apache alongside the
+                  Java API work. I took part in code reviews and Azure DevOps
+                  releases and helped improve backend performance by about 25%.
+                </p>
+              </details>
+            </article>
+          </div>
         </div>
-    </section>
-
-    <!-- ===== AWARDS & HACKATHONS SECTION ===== -->
-    <section id="awards" class="awards">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title reveal">Awards & Hackathons</h2>
-                <p class="section-subtitle reveal">// recognition & competitions</p>
-            </div>
-
-            <div class="awards-grid">
-
-                <div class="award-card glass-card reveal">
-                    <div class="award-icon award-icon-gold">
-                        <i class="fas fa-medal"></i>
-                    </div>
-                    <span class="badge badge-amber award-rank">2nd Prize</span>
-                    <h3 class="award-title">Gemini 3 Bengaluru Hackathon</h3>
-                    <p class="award-project">Zeppy — Multilingual AI Voice Agent</p>
-                    <p class="award-event">Google DeepMind × Cerebral Valley</p>
-                    <span class="award-year">2026</span>
-                </div>
-
-                <div class="award-card glass-card reveal">
-                    <div class="award-icon award-icon-indigo">
-                        <i class="fab fa-aws"></i>
-                    </div>
-                    <span class="badge badge-indigo award-rank">Hackathon Entry</span>
-                    <h3 class="award-title">Amazon Nova AI Hackathon</h3>
-                    <p class="award-project">Autonomous Nova — Enterprise AI Platform</p>
-                    <p class="award-event">AWS Builder · Published Technical Article</p>
-                    <span class="award-year">2026</span>
-                    <a href="https://builder.aws.com/content/3Ar4KEPWDqzk5LJjEdOq09rTxAO/autonomous-nova-how-we-built-an-ai-operations-layer-for-startups-using-amazon-nova"
-                        target="_blank" class="award-link">Read Article <i class="fas fa-arrow-right"></i></a>
-                </div>
-
-                <div class="award-card glass-card reveal">
-                    <div class="award-icon award-icon-violet">
-                        <i class="fab fa-microsoft"></i>
-                    </div>
-                    <span class="badge badge-violet award-rank">Hackathon Entry</span>
-                    <h3 class="award-title">Microsoft Agents League</h3>
-                    <p class="award-project">KnowledgeForge — Interactive AI Learning</p>
-                    <p class="award-event">Creative Apps Track</p>
-                    <span class="award-year">2026</span>
-                </div>
-
-                <div class="award-card glass-card reveal">
-                    <div class="award-icon award-icon-cyan">
-                        <i class="fas fa-robot"></i>
-                    </div>
-                    <span class="badge badge-cyan award-rank">Hackathon Entry</span>
-                    <h3 class="award-title">AllThingsAgentic Hackathon</h3>
-                    <p class="award-project">Cup Work — Autonomous Desktop Agent</p>
-                    <p class="award-event">Devpost Submission</p>
-                    <span class="award-year">2026</span>
-                    <a href="https://devpost.com/software/hey-jave" target="_blank" class="award-link">View Submission
-                        <i class="fas fa-arrow-right"></i></a>
-                </div>
-
-            </div>
+      </section>
+      <section class="wrap split section" id="skills">
+        <div>
+          <p class="eyebrow">Technical practice</p>
+          <h2>Skills<span>.</span></h2>
         </div>
-    </section>
-
-    <!-- ===== SKILLS SECTION ===== -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title reveal">Skills</h2>
-                <p class="section-subtitle reveal">// technical capabilities</p>
-            </div>
-
-            <div class="skill-tabs reveal">
-                <div class="skill-tab active" data-tab="languages">Languages</div>
-                <div class="skill-tab" data-tab="backend">Backend</div>
-                <div class="skill-tab" data-tab="ai">AI / Agents</div>
-                <div class="skill-tab" data-tab="cloud">Cloud & DevOps</div>
-                <div class="skill-tab" data-tab="databases">Databases</div>
-                <div class="skill-tab" data-tab="security">Security</div>
-            </div>
-
-            <!-- Languages -->
-            <div class="skill-content active" id="languages">
-                <div class="skill-item"><i class="devicon-python-plain colored"></i><span>Python</span></div>
-                <div class="skill-item"><i class="devicon-go-plain colored"></i><span>Go</span></div>
-                <div class="skill-item"><i class="devicon-java-plain colored"></i><span>Java</span></div>
-                <div class="skill-item"><i class="devicon-php-plain colored"></i><span>PHP</span></div>
-                <div class="skill-item"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
-                <div class="skill-item"><i class="devicon-typescript-plain colored"></i><span>TypeScript</span></div>
-                <div class="skill-item"><i class="devicon-cplusplus-plain colored"></i><span>C++</span></div>
-            </div>
-
-            <!-- Backend -->
-            <div class="skill-content" id="backend">
-                <div class="skill-item"><i class="devicon-fastapi-original colored"></i><span>FastAPI</span></div>
-                <div class="skill-item"><i class="devicon-spring-plain colored"></i><span>Spring Boot</span></div>
-                <div class="skill-item"><i class="devicon-django-plain colored"></i><span>Django</span></div>
-                <div class="skill-item"><i class="devicon-laravel-plain colored"></i><span>Laravel</span></div>
-                <div class="skill-item"><i class="devicon-nodejs-plain colored"></i><span>Node.js</span></div>
-                <div class="skill-item"><i class="devicon-react-original colored"></i><span>React</span></div>
-                <div class="skill-item"><i class="fas fa-plug"></i><span>REST / WebSocket</span></div>
-                <div class="skill-item"><i class="fas fa-cubes"></i><span>Microservices</span></div>
-            </div>
-
-            <!-- AI / Agents -->
-            <div class="skill-content" id="ai">
-                <div class="skill-item"><i class="fas fa-robot"></i><span>LangChain</span></div>
-                <div class="skill-item"><i class="fas fa-project-diagram"></i><span>LangGraph</span></div>
-                <div class="skill-item"><i class="fas fa-search"></i><span>RAG / Multimodal RAG</span></div>
-                <div class="skill-item"><i class="fas fa-sitemap"></i><span>Multi-Agent Systems</span></div>
-                <div class="skill-item"><i class="fas fa-vector-square"></i><span>Text / Image Embeddings</span></div>
-                <div class="skill-item"><i class="fas fa-chart-bar"></i><span>LLM Evaluation</span></div>
-                <div class="skill-item"><i class="fas fa-flask"></i><span>LangSmith</span></div>
-                <div class="skill-item"><i class="fas fa-brain"></i><span>Google ADK</span></div>
-                <div class="skill-item"><i class="fas fa-cloud"></i><span>AWS Bedrock</span></div>
-                <div class="skill-item"><i class="fas fa-desktop"></i><span>Computer Use Agents</span></div>
-            </div>
-
-            <!-- Cloud & DevOps -->
-            <div class="skill-content" id="cloud">
-                <div class="skill-item"><i class="devicon-amazonwebservices-plain-wordmark colored"></i><span>AWS</span>
-                </div>
-                <div class="skill-item"><i class="devicon-googlecloud-plain colored"></i><span>Google Cloud</span></div>
-                <div class="skill-item"><i class="devicon-azure-plain colored"></i><span>Azure</span></div>
-                <div class="skill-item"><i class="devicon-kubernetes-plain colored"></i><span>Kubernetes</span></div>
-                <div class="skill-item"><i class="devicon-docker-plain colored"></i><span>Docker</span></div>
-                <div class="skill-item"><i class="devicon-helm-original colored"></i><span>Helm</span></div>
-                <div class="skill-item"><i class="fas fa-bolt"></i><span>KEDA</span></div>
-                <div class="skill-item"><i class="fas fa-infinity"></i><span>CI/CD</span></div>
-                <div class="skill-item"><i class="devicon-linux-plain colored"></i><span>Linux</span></div>
-                <div class="skill-item"><i class="devicon-prometheus-original colored"></i><span>Prometheus</span></div>
-            </div>
-
-            <!-- Databases -->
-            <div class="skill-content" id="databases">
-                <div class="skill-item"><i class="devicon-postgresql-plain colored"></i><span>PostgreSQL</span></div>
-                <div class="skill-item"><i class="devicon-mongodb-plain colored"></i><span>MongoDB</span></div>
-                <div class="skill-item"><i class="devicon-redis-plain colored"></i><span>Redis</span></div>
-                <div class="skill-item"><i class="fas fa-database"></i><span>ChromaDB</span></div>
-                <div class="skill-item"><i class="fas fa-project-diagram"></i><span>FalkorDB</span></div>
-                <div class="skill-item"><i class="fas fa-search"></i><span>Azure AI Search</span></div>
-                <div class="skill-item"><i class="fas fa-stream"></i><span>Apache Kafka</span></div>
-                <div class="skill-item"><i class="fas fa-layer-group"></i><span>Vector Search</span></div>
-            </div>
-
-            <!-- Security -->
-            <div class="skill-content" id="security">
-                <div class="skill-item"><i class="fas fa-key"></i><span>Keycloak</span></div>
-                <div class="skill-item"><i class="fas fa-lock"></i><span>OAuth2 / JWT</span></div>
-                <div class="skill-item"><i class="fas fa-certificate"></i><span>mTLS</span></div>
-                <div class="skill-item"><i class="fas fa-network-wired"></i><span>Service Mesh</span></div>
-                <div class="skill-item"><i class="fas fa-shield-alt"></i><span>K8s Network Policies</span></div>
-                <div class="skill-item"><i class="fas fa-eye"></i><span>Sysmon / Splunk</span></div>
-            </div>
+        <div class="skillgrid">
+          <article>
+            <h3>Cloud & delivery</h3>
+            <p>
+              AWS (EKS, ECS, EC2, S3, RDS, Lambda), Azure AKS, Terraform,
+              Docker, Helm, Jenkins, GitHub Actions
+            </p>
+          </article>
+          <article>
+            <h3>Backend & data</h3>
+            <p>
+              Python, Go, Java, FastAPI, Spring Boot, REST, PostgreSQL, Kafka,
+              Spark, Airflow, Hive
+            </p>
+          </article>
+          <article>
+            <h3>Applied AI</h3>
+            <p>
+              RAG, LangGraph, vector search, multimodal embeddings, LangSmith
+              evaluation, LiteRT, LiteLLM
+            </p>
+          </article>
+          <article>
+            <h3>Reliability & security</h3>
+            <p>
+              OpenTelemetry, Prometheus, Grafana, CloudWatch, Splunk, Keycloak,
+              OAuth 2.0, mutual TLS
+            </p>
+          </article>
         </div>
-    </section>
-
-    <!-- ===== EDUCATION SECTION ===== -->
-    <section id="education" class="education">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title reveal">Education & Certifications</h2>
-                <p class="section-subtitle reveal">// academic background</p>
-            </div>
-
-            <div class="education-grid">
-                <!-- Education card -->
-                <div class="education-card glass-card reveal">
-                    <div class="edu-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <div class="edu-body">
-                        <span class="badge badge-indigo">B.E.</span>
-                        <h3 class="edu-degree">Bachelor of Engineering</h3>
-                        <p class="edu-field">Computer Science and Engineering</p>
-                        <p class="edu-institution">Saveetha School of Engineering</p>
-                        <p class="edu-meta">Chennai, Tamil Nadu &nbsp;·&nbsp; 2019 – 2023 &nbsp;·&nbsp; GPA 8.4</p>
-                        <div class="edu-achievements">
-                            <p><i class="fas fa-award" style="color:var(--accent-amber)"></i> Awarded for top project in
-                                NLP-based sentiment analysis</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Certifications -->
-                <div class="certifications reveal">
-                    <h3 class="certs-title">Professional Certifications</h3>
-                    <div class="cert-cards">
-                        <div class="cert-card glass-card">
-                            <div class="cert-icon cert-icon-blue">
-                                <i class="fab fa-microsoft"></i>
-                            </div>
-                            <div class="cert-info">
-                                <h4>AZ-305: Azure Solutions Architect Expert</h4>
-                                <p>Microsoft &nbsp;·&nbsp; September 2025</p>
-                                <p class="cert-id">ID: 3BC2CU-B5EC3A</p>
-                            </div>
-                        </div>
-                        <div class="cert-card glass-card">
-                            <div class="cert-icon cert-icon-blue">
-                                <i class="fab fa-microsoft"></i>
-                            </div>
-                            <div class="cert-info">
-                                <h4>AZ-104: Azure Administrator Associate</h4>
-                                <p>Microsoft &nbsp;·&nbsp; September 2025</p>
-                                <p class="cert-id">ID: 01E9AF-4CC0B0</p>
-                            </div>
-                        </div>
-                        <div class="cert-card glass-card">
-                            <div class="cert-icon cert-icon-orange">
-                                <i class="fas fa-cloud"></i>
-                            </div>
-                            <div class="cert-info">
-                                <h4>OCI Generative AI Professional</h4>
-                                <p>Oracle Cloud Infrastructure &nbsp;·&nbsp; October 2025</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      </section>
+      <section class="wrap split section" id="awards">
+        <div>
+          <p class="eyebrow">Awards & credentials</p>
+          <h2>Recognition<span>.</span></h2>
         </div>
-    </section>
-
-    <!-- ===== CONTACT SECTION ===== -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title reveal">Contact</h2>
-                <p class="section-subtitle reveal">// get in touch</p>
-            </div>
-
-            <div class="contact-intro reveal">
-                <p>Currently open to AI Engineer, Backend Engineer, and Cloud-Native / Platform Engineer roles. Feel
-                    free to reach out.</p>
-            </div>
-
-            <div class="contact-cards reveal">
-                <div class="contact-card glass-card">
-                    <div class="contact-icon">
-                        <i class="fas fa-map-marker-alt"></i>
-                    </div>
-                    <h3>Location</h3>
-                    <p>Bengaluru, India</p>
-                </div>
-                <div class="contact-card glass-card">
-                    <div class="contact-icon">
-                        <i class="fas fa-envelope"></i>
-                    </div>
-                    <h3>Email</h3>
-                    <p><a href="mailto:nagireddybv5@gmail.com">nagireddybv5@gmail.com</a></p>
-                </div>
-                <div class="contact-card glass-card">
-                    <div class="contact-icon">
-                        <i class="fab fa-linkedin-in"></i>
-                    </div>
-                    <h3>LinkedIn</h3>
-                    <p><a href="https://www.linkedin.com/in/b-v-nagi-reddy-741612203/"
-                            target="_blank">b-v-nagi-reddy</a></p>
-                </div>
-                <div class="contact-card glass-card">
-                    <div class="contact-icon">
-                        <i class="fab fa-github"></i>
-                    </div>
-                    <h3>GitHub</h3>
-                    <p><a href="https://github.com/Niteesh57" target="_blank">Niteesh57</a></p>
-                </div>
-            </div>
-
-            <div class="contact-social-row reveal">
-                <a href="https://www.linkedin.com/in/b-v-nagi-reddy-741612203/" target="_blank"
-                    class="contact-social-link">
-                    <i class="fab fa-linkedin-in"></i>
-                </a>
-                <a href="https://github.com/Niteesh57" target="_blank" class="contact-social-link">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="mailto:nagireddybv5@gmail.com" class="contact-social-link">
-                    <i class="far fa-envelope"></i>
-                </a>
-                <a href="https://www.youtube.com/channel/UC2TeREKWZaMajhcaQkg6eZA" target="_blank"
-                    class="contact-social-link">
-                    <i class="fab fa-youtube"></i>
-                </a>
-            </div>
+        <div class="awards">
+          <h3>Gemini 3 Bengaluru Hackathon</h3>
+          <p>
+            Second prize among 80+ teams for a multilingual voice agent.
+            <a href="#event-zeppy">Read the Zeppy story</a>
+          </p>
+          <h3>Amazon Nova AI Hackathon</h3>
+          <p>
+            Bonus Blog Post Prize for Autonomous Nova.
+            <a
+              href="https://builder.aws.com/content/3Ar4KEPWDqzk5LJjEdOq09rTxAO/autonomous-nova-how-we-built-an-ai-operations-layer-for-startups-using-amazon-nova"
+              >Read the build story ↗</a
+            >
+          </p>
+          <h3>Toshiba</h3>
+          <p>Special MD Award</p>
+          <h3>Global AI Community</h3>
+          <p>
+            Agents League, Creative Apps participation.
+            <a
+              href="https://globalai.community/badges/baeb40b1-9933-4e14-ba2c-2ce04e6e1801"
+              >View badge ↗</a
+            >
+          </p>
+          <details id="education">
+            <summary>Education & certifications</summary>
+            <p>
+              B.E. in Computer Science and Engineering, Saveetha School of
+              Engineering, Chennai · 2019–2023
+            </p>
+            <p>
+              Microsoft Azure Administrator (AZ-104) · Azure Solutions Architect
+              (AZ-305) · OCI 2025 Generative AI Professional
+            </p>
+          </details>
         </div>
-    </section>
-
-    <!-- ===== FOOTER ===== -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <a href="#home">
-                        <span class="logo-text">BV</span>
-                        <span class="logo-dot"></span>
-                    </a>
-                </div>
-                <p class="footer-text">Building AI-powered products and the infrastructure that makes them work.</p>
-                <div class="footer-socials">
-                    <a href="https://www.linkedin.com/in/b-v-nagi-reddy-741612203/" target="_blank"
-                        class="footer-social-link"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="https://github.com/Niteesh57" target="_blank" class="footer-social-link"><i
-                            class="fab fa-github"></i></a>
-                    <a href="mailto:nagireddybv5@gmail.com" class="footer-social-link"><i
-                            class="far fa-envelope"></i></a>
-                    <a href="https://www.youtube.com/channel/UC2TeREKWZaMajhcaQkg6eZA" target="_blank"
-                        class="footer-social-link"><i class="fab fa-youtube"></i></a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; <span id="footer-year"></span> Nagi Reddy B V · All Rights Reserved.</p>
-            </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s talk<span>.</span></h2>
+        <a class="email" href="mailto:nagireddybv5@gmail.com"
+          >nagireddybv5@gmail.com ↗</a
+        >
+        <div class="footerlinks">
+          <a href="https://www.linkedin.com/in/b-v-nagi-reddy-741612203/"
+            >LinkedIn ↗</a
+          ><a href="https://github.com/Niteesh57">GitHub ↗</a
+          ><a href="https://medium.com/@nagireddybv5">Writing ↗</a
+          ><a href="https://www.youtube.com/channel/UC2TeREKWZaMajhcaQkg6eZA"
+            >YouTube ↗</a
+          ><a href="#home">Back to top ↑</a>
         </div>
+      </div>
     </footer>
-
-    <!-- Back to Top -->
-    <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top">
-        <i class="fas fa-arrow-up"></i>
-    </a>
-
-    <!-- Scripts -->
-    <script src="js/main.js"></script>
-</body>
-
+  </body>
 </html>
