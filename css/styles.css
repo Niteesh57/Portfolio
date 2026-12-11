@@ -121,8 +121,7 @@ footer h2 span {
 .eyebrow,
 small,
 figcaption,
-.stack,
-.art b {
+.stack {
   font-family: var(--mono);
 }
 .eyebrow,
@@ -254,146 +253,7 @@ main h2 span {
 .card {
   border: 1px solid var(--line);
   background: #fffef8;
-  align-self: start;
-}
-.art {
-  height: 155px;
-  overflow: hidden;
-  display: grid;
-  place-items: center;
-  position: relative;
-  border-bottom: 1px solid var(--line);
-}
-.art > * {
-  transition: transform 0.35s ease;
-}
-.card:hover .art > * {
-  transform: scale(1.06);
-}
-.graph {
-  background-color: #d6e9ae;
-  background-image: radial-gradient(#768d5980 1px, transparent 1px);
-  background-size: 11px 11px;
-}
-.net {
-  width: 164px;
-  height: 95px;
-  position: relative;
-  display: grid;
-  place-items: center;
-}
-.net b,
-.net i {
-  display: grid;
-  place-items: center;
-  position: absolute;
-  background: #223d31;
-  color: white;
-  border: 2px solid #416444;
-}
-.net b {
-  border-radius: 50%;
-  width: 53px;
-  height: 53px;
-  z-index: 1;
-}
-.net i {
-  width: 15px;
-  height: 15px;
-  border-radius: 3px;
-  left: 8%;
-  top: 12%;
-}
-.net i:before {
-  content: "";
-  position: absolute;
-  width: 66px;
-  left: 6px;
-  top: 7px;
-  height: 1px;
-  background: #426446;
-  transform-origin: left;
-  transform: rotate(27deg);
-}
-.net i:nth-child(2) {
-  top: 79%;
-}
-.net i:nth-child(2):before {
-  transform: rotate(-28deg);
-}
-.net i:nth-child(3) {
-  left: 86%;
-  top: 10%;
-}
-.net i:nth-child(3):before {
-  transform: rotate(154deg);
-}
-.net i:nth-child(4) {
-  left: 86%;
-  top: 78%;
-}
-.net i:nth-child(4):before {
-  transform: rotate(207deg);
-}
-.net i:nth-child(5) {
-  display: none;
-}
-.nova {
-  background:
-    repeating-linear-gradient(0deg, transparent 0 12px, #ffffff15 12px 13px),
-    #344144;
-  color: #ffca9b;
-}
-.orbit {
-  width: 150px;
-  height: 90px;
-  display: grid;
-  place-items: center;
-  position: relative;
-}
-.orbit:before,
-.orbit:after,
-.orbit i {
-  content: "";
-  position: absolute;
-  width: 142px;
-  height: 51px;
-  border: 1px solid #ffcf9c;
-  border-radius: 50%;
-  transform: rotate(26deg);
-}
-.orbit:after {
-  transform: rotate(-26deg);
-}
-.orbit i {
-  transform: rotate(90deg);
-}
-.orbit b {
-  font-size: 2rem;
-}
-.chip {
-  background: repeating-linear-gradient(
-    135deg,
-    #c2c5e5 0 9px,
-    #b5b8db 9px 10px
-  );
-}
-.processor {
-  display: grid;
-  place-items: center;
-  width: 92px;
-  height: 92px;
-  border: 6px dashed #434765;
-  outline: 1px solid #535675;
-  background: #a5a8cc;
-  transform: rotate(-8deg);
-}
-.processor b {
-  border: 1px solid #4a506c;
-  padding: 15px;
-  background: #333957;
-  color: #eee;
-  font-size: 20px;
+  border-top: 3px solid #63873b;
 }
 .cardbody {
   padding: 20px;
@@ -408,6 +268,29 @@ main h2 span {
   line-height: 1.12;
   letter-spacing: -0.045em;
   margin: 8px 0;
+}
+.skills-link {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--acid);
+}
+.card h3 {
+  font: 650 clamp(1.35rem, 2vw, 1.7rem) / 1.2 var(--sans);
+  letter-spacing: -0.025em;
+}
+.project-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+}
+.project-stack li {
+  padding: 3px 8px;
+  background: #eaece0;
+  color: var(--ink);
+  font: 600 0.8rem / 1.5 var(--mono);
 }
 .card p {
   margin: 9px 0;
@@ -615,19 +498,10 @@ footer {
   .career {
     padding-block: 44px;
   }
-  .art {
-    height: 145px;
-  }
 }
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-  .art > * {
-    transition: none;
-  }
-  .card:hover .art > * {
-    transform: none;
   }
 }
 

@@ -33,18 +33,18 @@
           <div>
             <div class="eyebrow"><i></i> Bengaluru, India</div>
             <h1>Nagi<br />Reddy<span>.</span></h1>
-            <h2>Cloud, backend &amp; AI engineer</h2>
+            <h2>Backend &amp; cloud engineer</h2>
             <p>
-              I build the services that move device data, the infrastructure
-              that keeps them running, and AI tools that help people use what
-              they know.
+              I build APIs with Python and FastAPI, run microservices on AWS and
+              Kubernetes, and use retrieval and inference to build AI applications.
             </p>
             <div class="actions">
-              <a class="btn" href="#projects">Explore my work ↓</a
+              <a class="btn" href="#projects">View projects ↓</a
               ><a class="quiet" href="static/Resume_Nagi_Reddy_BV.pdf" download
                 >Résumé ↓</a
               >
             </div>
+            <a class="skills-link" href="#skills">View technical skills ↓</a>
           </div>
           <figure class="portrait">
             <div class="photo">
@@ -65,47 +65,51 @@
       <section class="work wrap" id="projects">
         <div class="sectionhead">
           <div>
-            <p class="eyebrow">Engineering portfolio</p>
-            <h2>Selected work<span>.</span></h2>
+            <h2>Selected projects<span>.</span></h2>
           </div>
           <a class="quiet" href="#archive">Repository index ↓</a>
         </div>
         <div class="cards">
           <article class="card">
-            <div class="art graph" aria-hidden="true">
-              <div class="net">
-                <i></i><i></i><i></i><i></i><i></i><b>K8s</b>
-              </div>
-            </div>
             <div class="cardbody">
-              <small>Cloud infrastructure</small>
-              <h3>Pilot Kubernetes</h3>
-              <p>What breaks when a Kubernetes resource fails?</p>
-              <div class="stack">Go · Kubernetes · FalkorDB</div>
-              <details>
-                <summary>Engineering notes</summary>
-                <p>
-                  I modeled cluster dependencies and RBAC relationships in
-                  FalkorDB and used Cypher to trace which services a failure
-                  could affect.
-                </p>
-              </details>
-              <a href="https://github.com/Niteesh57/Pilot-Kubernetes"
-                >GitHub repository ↗</a
-              >
+              <small>Backend development · Buildnetic</small>
+              <h3>Product matching API</h3>
+              <p>Built a Python API that matches products using text and images, raising matching accuracy from about 60% to 75%.</p>
+              <ul class="project-stack" aria-label="Technologies">
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>PostgreSQL</li>
+                <li>pgvector</li>
+              </ul>
+              <a href="#buildnetic">View role details ↓</a>
             </div>
           </article>
           <article class="card">
-            <div class="art nova" aria-hidden="true">
-              <div class="orbit"><i></i><b>✳</b></div>
-            </div>
             <div class="cardbody">
-              <small>Agentic AI</small>
+              <small>Cloud infrastructure · Kamikaze Solutions</small>
+              <h3>IoT streaming platform</h3>
+              <p>Maintain seven microservices for a platform designed for about 100,000 devices and automate deployments on AWS.</p>
+              <ul class="project-stack" aria-label="Technologies">
+                <li>AWS EKS</li>
+                <li>Kubernetes</li>
+                <li>Terraform</li>
+                <li>Kafka</li>
+              </ul>
+              <a href="#kamikaze">View role details ↓</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="cardbody">
+              <small>AI application backend</small>
               <h3>Autonomous Nova</h3>
-              <p>Bring an operator into the agent’s decision loop.</p>
-              <div class="stack">Python · FastAPI · AWS Bedrock</div>
-              <details>
-                <summary>Engineering notes</summary>
+              <p>Connected model inference and retrieval to a FastAPI backend where an operator approves proposed DevOps actions.</p>
+              <ul class="project-stack" aria-label="Technologies">
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>Amazon Bedrock</li>
+                <li>WebSockets</li>
+              </ul>
+              <details><summary>Engineering notes</summary>
                 <p>
                   I built a FastAPI backend that combines Bedrock inference,
                   retrieval and WebSockets. DevOps actions require human
@@ -122,16 +126,40 @@
             </div>
           </article>
           <article class="card">
-            <div class="art chip" aria-hidden="true">
-              <div class="processor"><b>ARM</b></div>
+            <div class="cardbody">
+              <small>Kubernetes tooling</small>
+              <h3>Pilot Kubernetes</h3>
+              <p>Mapped Kubernetes dependencies and access rules to trace which services a resource failure could affect.</p>
+              <ul class="project-stack" aria-label="Technologies">
+                <li>Go</li>
+                <li>Kubernetes</li>
+                <li>FalkorDB</li>
+                <li>Cypher</li>
+              </ul>
+              <details><summary>Engineering notes</summary>
+                <p>
+                  I modeled cluster dependencies and RBAC relationships in
+                  FalkorDB and used Cypher to trace which services a failure
+                  could affect.
+                </p>
+              </details>
+              <a href="https://github.com/Niteesh57/Pilot-Kubernetes"
+                >GitHub repository ↗</a
+              >
             </div>
+          </article>
+          <article class="card">
             <div class="cardbody">
               <small>Edge inference</small>
               <h3>SiliconGraph</h3>
-              <p>Explore what it takes to run a model on ARM.</p>
-              <div class="stack">C++ · MLIR · LiteRT</div>
-              <details>
-                <summary>Engineering notes</summary>
+              <p>Worked on quantization and memory planning to run models locally on ARM hardware.</p>
+              <ul class="project-stack" aria-label="Technologies">
+                <li>C++</li>
+                <li>MLIR</li>
+                <li>LiteRT</li>
+                <li>ARM</li>
+              </ul>
+              <details><summary>Engineering notes</summary>
                 <p>
                   I worked on model optimization, quantization and memory
                   planning for ARM hardware, using LiteRT for local inference
@@ -141,6 +169,20 @@
               <a href="https://github.com/Niteesh57/SiliconGraph"
                 >GitHub repository ↗</a
               >
+            </div>
+          </article>
+          <article class="card">
+            <div class="cardbody">
+              <small>Real-time voice · Team project</small>
+              <h3>Zeppy</h3>
+              <p>Co-built a multilingual voice agent that calls businesses in parallel and summarizes their answers.</p>
+              <ul class="project-stack" aria-label="Technologies">
+                <li>LiveKit</li>
+                <li>WebRTC</li>
+                <li>Gemini</li>
+                <li>Twilio</li>
+              </ul>
+              <a href="#event-zeppy">Read the project story ↓</a>
             </div>
           </article>
         </div>
@@ -549,7 +591,7 @@
             <h2>Experience<span>.</span></h2>
           </div>
           <div>
-            <article class="job">
+            <article class="job" id="kamikaze">
               <small>Nov 2025 – present</small>
               <h3>Kamikaze Solutions</h3>
               <strong>Junior Cloud Development Engineer</strong>
@@ -573,7 +615,7 @@
                 </p>
               </details>
             </article>
-            <article class="job">
+            <article class="job" id="buildnetic">
               <small>May – Nov 2025</small>
               <h3>Buildnetic</h3>
               <strong>Software Developer</strong>
